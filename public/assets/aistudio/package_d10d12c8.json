@@ -1,0 +1,24 @@
+{
+  "name": "pempek-dika",
+  "version": "2.0.0",
+  "description": "Sistem Informasi Promosi & Pemesanan Pempek Dika (Vercel + Neon PostgreSQL)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "db:migrate": "node scripts/migrate.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "ws": "^8.18.0"
+  }
+}
